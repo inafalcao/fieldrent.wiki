@@ -4,3 +4,13 @@
                     User | Password
 -------------------------| -------------
 fieldrentapp@gmail.com   | field1590
+
+### MySQL OpenShift
+
+**Connection URL**: mysql://$OPENSHIFT_MYSQL_DB_HOST:$OPENSHIFT_MYSQL_DB_PORT/
+
+        -     |  -
+--------------| -------------
+    Root User | admin4SmAljq
+Root Password | urs6r4NRHjqf
+Database Name | fieldrent
