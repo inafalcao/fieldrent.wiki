@@ -14,3 +14,10 @@ fieldrentapp@gmail.com   | field1590
     Root User | admin4SmAljq
 Root Password | urs6r4NRHjqf
 Database Name | fieldrent
+
+### Tomcat Manager
+
+
+                    User | Password
+-------------------------| -------------
+             fieldrent   | field1590
