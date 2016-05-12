@@ -1,6 +1,13 @@
-Do not forget the steps:
+#### Do not forget the steps:
 
-* Change the application.properties
-* Run `mvn clean package -DskipTests`
-* Rename war to ROOT.war
-* Upload
+1. Change the application.properties
+
+* Comment the secction `#Local`
+* Uncomment the secction `#Remote`
+
+2. Run 
+
+`mvn clean package -DskipTests`
+
+3. Rename war to ROOT.war
+4. Upload
