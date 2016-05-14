@@ -11,3 +11,6 @@
 
 3. Rename war to ROOT.war
 4. Upload
+
+### Url
+http://fieldrent-fieldrentapp.rhcloud.com
