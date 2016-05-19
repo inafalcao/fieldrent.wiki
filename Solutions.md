@@ -14,7 +14,7 @@ https://bugzilla.redhat.com/show_bug.cgi?id=1085282
 
 `mysql> show variables where Variable_name = 'innodb_use_native_aio';`
 
-#### Solution to database reconect
+#### Solution to database reconnect
 
 http://stackoverflow.com/a/31224434/2228536
 
