@@ -1,3 +1,10 @@
+### MySQL Amazon
+        -     |  -
+--------------| -------------
+    Root User | root
+Root Password | urs6r4NRHjqf
+
+
 ### Gmail & OpenShift
 
 
