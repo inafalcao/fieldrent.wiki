@@ -4,6 +4,11 @@
     Root User | root
 Root Password | urs6r4NRHjqf
 
+### MySQL CPanel
+        -     |  -
+--------------| -------------
+    Root User | noalvopa_ina
+Root Password | Q,A2,WNi.71+
 
 ### Gmail & OpenShift
 
